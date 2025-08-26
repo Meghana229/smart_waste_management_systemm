@@ -1,0 +1,28 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Login - Smart Waste</title><link rel="stylesheet" href="assets/styles.css"></head><body>
+<nav class="nav"><div class="brand"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l1 9 6-18 1 9h6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Smart Waste Management</div>
+<div class="menu"><a href="index.html">Home</a><a href="upload.html">Upload Waste</a><a class="active" href="admin.html">Admin Login</a></div></nav>
+
+<div class="form">
+  <h3>Admin Login (Demo)</h3>
+  <input class="input" id="user" placeholder="Username">
+  <input class="input" id="pass" placeholder="Password" type="password">
+  <div style="display:flex;gap:8px;margin-top:8px">
+    <button class="btn primary" id="loginBtn">Login</button>
+    <button class="btn" id="cancelBtn">Cancel</button>
+  </div>
+  <div id="msg" class="small" style="margin-top:10px;color:var(--muted)"></div>
+</div>
+
+<footer class="footer"><div><strong>♻ Smart Waste Management</strong><div class="small">Making waste sorting intelligent and efficient.</div></div><div class="small">© 2025 Smart Waste Management System</div></footer>
+
+<script>
+document.getElementById('loginBtn').onclick = ()=>{
+  const u = document.getElementById('user').value, p = document.getElementById('pass').value;
+  if(u==='admin' && p==='password'){ alert('Login successful (demo).'); window.location='index.html'; }
+  else document.getElementById('msg').textContent = 'Invalid credentials. Use admin / password (demo).';
+}
+document.getElementById('cancelBtn').onclick = ()=>{ window.location='index.html'; }
+</script>
+</body></html>

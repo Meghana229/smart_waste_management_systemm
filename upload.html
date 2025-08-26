@@ -1,0 +1,24 @@
+
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload Waste Image - Smart Waste</title><link rel="stylesheet" href="assets/styles.css"></head><body>
+<nav class="nav"><div class="brand"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l1 9 6-18 1 9h6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Smart Waste Management</div>
+<div class="menu"><a href="index.html">Home</a><a class="active" href="upload.html">Upload Waste</a><a href="admin.html">Admin Login</a></div></nav>
+
+<div class="upload-wrap">
+  <div class="preview" id="preview"> <div class="small">No image selected</div> </div>
+  <div class="controls">
+    <div class="card">
+      <h3 style="margin:0 0 8px">Upload Image</h3>
+      <div class="small" style="margin-bottom:12px;color:var(--muted)">Choose a photo of the waste item.</div>
+      <input id="imageFile" type="file" accept="image/*" class="input">
+      <div style="height:12px"></div>
+      <button id="doUpload" class="btn primary">Classify Image</button>
+      <div id="result" style="margin-top:16px"></div>
+    </div>
+    <div style="height:18px"></div>
+    <div class="card small">This demo simulates AI classification locally. No upload to server.</div>
+  </div>
+</div>
+
+<footer class="footer"><div><strong>♻ Smart Waste Management</strong><div class="small">Making waste sorting intelligent and efficient.</div></div><div class="small">© 2025 Smart Waste Management System</div></footer>
+<script src="assets/app.js"></script></body></html>
